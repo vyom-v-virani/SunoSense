@@ -1,0 +1,3 @@
+# SunoSense
+
+SunoSense is an automated audio classifier for AI-generated music, inspired by the kind of licensing and authenticity pipeline a platform like Suno might need to operate at scale. Raw audio files are processed through a feature extraction stage using librosa (MFCCs, spectral features, rhythm) and stored as structured Parquet files, then dimensionality-reduced with PCA before being fed into a Decision Tree and Random Forest ensemble for classification. A lightweight FastAPI service exposes the trained models as a REST endpoint, making it straightforward to submit an audio clip and receive a prediction in real time.

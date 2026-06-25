@@ -1,0 +1,11 @@
+librosa
+scikit-learn
+pandas
+numpy
+fastapi
+uvicorn
+joblib
+matplotlib
+seaborn
+pyarrow
+datasets
